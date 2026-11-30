@@ -120,4 +120,4 @@ jobs:
 
           git("commit", "-m", "docs: synchronize TODO list with dev implementation")
           git("push", "origin", "HEAD:dev")
-PY
+          PY
